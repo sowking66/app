@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>綠果工具｜iOS 安裝中心</title>
+<style>
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{margin:0 auto;max-width:430px;background:#f4f4f2;color:#14161a;
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft JhengHei",sans-serif;
+    padding:36px 18px calc(36px + env(safe-area-inset-bottom));text-align:center}
+  .icon{width:118px;height:118px;border-radius:27px;box-shadow:0 14px 34px rgba(20,22,26,.2)}
+  h1{font-size:27px;margin:20px 0 6px}
+  .ver{color:#8a8f98;font-size:13px;letter-spacing:.12em}
+  .desc{color:#5c6169;line-height:1.75;font-size:15px;margin:16px 6px 26px}
+  .install{display:block;background:#1d3a2a;color:#fff;text-decoration:none;font-size:18px;
+    font-weight:700;padding:17px;border-radius:16px}
+  .back{display:block;margin-top:12px;background:#fff;color:#14161a;text-decoration:none;
+    font-size:16px;font-weight:600;padding:15px;border:1px solid #e7e7e3;border-radius:16px}
+  .steps{text-align:left;background:#fff;border:1px solid #e7e7e3;border-radius:18px;
+    padding:18px 18px 8px;margin-top:26px}
+  .steps h2{font-size:16px;margin:0 0 12px}
+  .steps ol{margin:0;padding-left:22px;color:#3c4048;line-height:1.9;font-size:14.5px;padding-bottom:12px}
+  .note{color:#8a8f98;font-size:12.5px;line-height:1.7;margin-top:18px}
+</style>
+</head>
+<body>
+  <img class="icon" src="../green-fruit-tools-icon.png" alt="綠果工具">
+  <h1>綠果工具</h1>
+  <div class="ver">VERSION 1.0.0 · GREEN FRUIT TOOLS</div>
+  <p class="desc">專門放資料的網站。安裝後在 iPhone 主畫面建立圖示，點開就是獨立視窗，不需要 App Store、不需要企業憑證。</p>
+  <a class="install" href="./綠果工具.mobileconfig">立即安裝</a>
+  <a class="back" href="https://app.sowking.top/">返回官方網站</a>
+  <div class="steps">
+    <h2>iPhone 安裝教學</h2>
+    <ol>
+      <li>用 Safari 開啟這一頁（不要用其他瀏覽器）</li>
+      <li>點「立即安裝」，允許下載描述檔</li>
+      <li>開啟「設定」，最上方點「已下載描述檔」</li>
+      <li>點右上角「安裝」，輸入手機密碼確認</li>
+      <li>回到主畫面，綠果工具圖示就出現了</li>
+    </ol>
+  </div>
+  <p class="note">描述檔未簽署，安裝時 iOS 會顯示未簽署提示，屬正常現象。本描述檔只建立主畫面圖示，不含 MDM、VPN 或憑證，可隨時在設定中移除。</p>
+<script>
+document.addEventListener("gesturestart", e => e.preventDefault());
+document.addEventListener("touchmove", e => { if (e.touches.length > 1) e.preventDefault(); }, { passive:false });
+</script>
+</body>
+</html>
