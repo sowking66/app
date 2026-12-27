@@ -1,0 +1,16 @@
+{
+  "name": "綠果工具",
+  "short_name": "綠果工具",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f4f2",
+  "theme_color": "#1d3a2a",
+  "icons": [
+    {
+      "src": "/green-fruit-tools-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
